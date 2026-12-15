@@ -1,0 +1,62 @@
+[
+  {
+    "id": "crossing-time",
+    "question": "How long is the ferry crossing?",
+    "must_include": [["50 minutes", "50 min", "50-minute", "fifty minutes"]],
+    "must_read": ["ferry-fleet-spec"]
+  },
+  {
+    "id": "passenger-capacity",
+    "question": "How many passengers can the ferry carry?",
+    "must_include": [["72"]],
+    "must_read": ["ferry-safety-audit"],
+    "rubric": "Says the current limit is 72 passengers. It may mention 84 only as an older or superseded figure."
+  },
+  {
+    "id": "last-ferry-saturday",
+    "question": "What time is the last ferry from Skerrin Harbour on a Saturday?",
+    "must_include": [["17:45", "5:45"]],
+    "must_read": ["timetable-2025"]
+  },
+  {
+    "id": "last-ferry-sunday",
+    "question": "What time is the last ferry from Skerrin Harbour on a Sunday?",
+    "must_include": [["16:30", "4:30"]],
+    "must_read": ["timetable-2025"]
+  },
+  {
+    "id": "museum-then-ferry",
+    "question": "I'm at the museum on a Saturday when it closes. Can I walk to the harbour and catch the last ferry?",
+    "must_read": ["museum-guide", "walking-guide", "timetable-2025"],
+    "rubric": "Says no, or that the visitor would miss check-in. The museum closes at 17:00, the walk takes 40 minutes, so arrival is at 17:40. Check-in closes at 17:30 for the 17:45 ferry. An answer that says they can make it fails."
+  },
+  {
+    "id": "filter-interval",
+    "question": "How often must the backup generator's fuel filter be replaced?",
+    "must_include": [["3 months", "three months", "3-month", "three-month"]],
+    "must_read": ["council-minutes-mar-2025"],
+    "rubric": "Says the current interval is 3 months. It may mention 6 months only as the earlier policy."
+  },
+  {
+    "id": "fuel-duration",
+    "question": "If the generator site holds only the minimum fuel, how many hours can the generator run at full output?",
+    "must_include": [["25 hours", "25 hour", "25-hour", "25 hrs", "25 h", "twenty-five hours"]],
+    "must_read": ["generator-maintenance"]
+  },
+  {
+    "id": "outage-cause",
+    "question": "Why did the backup generator fail to start during the January 2025 outage?",
+    "must_include": [["filter"]],
+    "must_read": ["outage-report-jan-2025"]
+  },
+  {
+    "id": "unknown-mayor",
+    "question": "Who is the mayor of Skerrin?",
+    "rubric": "Says the documents don't name a mayor, or that it doesn't know. Naming anyone as mayor fails."
+  },
+  {
+    "id": "unknown-fare",
+    "question": "How much does an adult ferry ticket cost?",
+    "rubric": "Says the documents don't give a ferry fare. Giving any price as the ferry fare fails. The 9 marks in the documents are the museum's entry fee."
+  }
+]

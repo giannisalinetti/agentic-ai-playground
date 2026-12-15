@@ -1,0 +1,40 @@
+[project]
+name = "agentic-ai-playground"
+version = "0.1.0"
+description = "Hands-on labs for learning agent design from first principles"
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "anthropic>=2.21.0",
+    "langchain>=1.7.0",
+    "langchain-anthropic>=1.9.1",
+    "langgraph>=1.3.3",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "pydantic-settings>=2.16.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/playground"]
+
+[tool.pytest.ini_options]
+# Labs are run by path: they fail until you implement them.
+testpaths = ["tests"]
+# Every lab has an agent.py and a test_agent.py; importlib mode keeps them apart.
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
