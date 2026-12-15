@@ -38,6 +38,8 @@ The lab checks fail until you write the code. That's the starting point, not a b
 
 Work in your own fork, and begin with [lab 01](labs/01_raw_loop/README.md). If you
 use Claude Code, [CLAUDE.md](CLAUDE.md) tells it to give hints and not solutions.
+Two commands help: `/lab-hint 01` when you're stuck, and `/lab-review 01` when you
+finish a lab.
 
 ## Labs
 
